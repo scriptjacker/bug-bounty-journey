@@ -53,6 +53,7 @@ const SKILLS = [
 ];
 
 const CERTS = [
+  ["Burp Suite Certified Practitioner (BSCP)", "PortSwigger", "Nov 2026"],
   ["Certified Ethical Hacker (CEH v13)", "EC-Council", "Nov 2025"],
   ["Web Application Penetration Tester eXtreme (eWPTX v3)", "INE Security", "Dec 2025"],
   ["eLearnSecurity Junior Penetration Tester (eJPT v2)", "INE Security", "Jan 2026"],
@@ -77,7 +78,7 @@ export function buildCv({ variant = "public", priv = null } = {}) {
     ? "Penetration Tester | Application Security Consultant | Security Researcher"
     : "Penetration Tester and Security Researcher | Web, API, Mobile, Cloud and AI Security";
 
-  const record = `Reported vulnerabilities to ${f.orgsHeadline} organizations including Apple, NVIDIA and the United Nations, with ${f.hofHeadline} Hall of Fame listings, a CVSS 9.0 Netwrix advisory and CVE-2025-56697. CEH, eWPTX, eJPT and APIsec certified.`;
+  const record = `Reported vulnerabilities to ${f.orgsHeadline} organizations including Apple, NVIDIA and the United Nations, with ${f.hofHeadline} Hall of Fame listings, a CVSS 9.0 Netwrix advisory and CVE-2025-56697. BSCP, CEH, eWPTX, eJPT and APIsec certified.`;
   const summary = withClients
     ? `Penetration tester and application security consultant. Through ScriptJacker LLP, runs manual VAPT engagements for SaaS companies in the Netherlands, Belgium, Germany and Slovenia, covering web applications, APIs, Android apps and cloud. ${record} Open to penetration testing, security consulting and application security roles.`
     : `Penetration tester and security researcher working on web applications, APIs, Android apps, cloud and AI systems. Founder of ScriptJacker LLP, which has run manual security testing for 150+ clients. ${record} Open to penetration testing, VAPT and AppSec roles.`;
@@ -138,7 +139,7 @@ export function buildCv({ variant = "public", priv = null } = {}) {
 
   const achievements = keep([
     "Ranked 21st of 10,000 (All India Rank 21) in the HackWithIndia 2026 Web Hacking Competition.",
-    "Led team ScriptJackers to 9 CTF podium finishes and 7 wins, including 1st of 68 squads at Cyber Arena 2026 (CompTIA and Quick Heal Academy), TechFusion 2026, Rootbreach at NIT Jalandhar, Cyber War 2026, RCS 2026, Cyberthon 2026 and Encrypted CTF.",
+    "Led teams ScriptJackers and daemon to 10 CTF podiums and 7 wins, including 1st of 68 and 2nd of 76 squads at Cyber Arena 2026 (CompTIA and Quick Heal Academy), TechFusion 2026, Rootbreach (NIT Jalandhar), Cyber War 2026, RCS 2026, Cyberthon 2026 and Encrypted CTF.",
     { only: "public", text: "Letters of appreciation from Thales PSIRT, Drexel University CISO, Maastricht University, GeeksforGeeks, Nykaa." },
   ]);
 

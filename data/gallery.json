@@ -73,6 +73,15 @@
   "h": 1414
  },
  {
+  "src": "assets/credentials/bscp.jpg",
+  "title": "Burp Suite Certified Practitioner (BSCP), PortSwigger",
+  "domain": "portswigger.net",
+  "category": "credential",
+  "verify": "https://portswigger.net/web-security/e/c/8ae3a5a077068ace",
+  "w": 1080,
+  "h": 880
+ },
+ {
   "src": "assets/credentials/apisec-acp.jpg",
   "title": "APIsec Certified Practitioner (ACP)",
   "domain": "apisecuniversity.com",
@@ -2011,5 +2020,21 @@
   "category": "award",
   "w": 1417,
   "h": 735
+ },
+ {
+  "src": "assets/awards/cyber-arena-2026-daemon-leaderboard.jpg",
+  "title": "Cyber Arena 2026 BTech track leaderboard, team daemon second of 76 squads with 13,823 points",
+  "domain": "lpu.in",
+  "category": "award",
+  "w": 1630,
+  "h": 801
+ },
+ {
+  "src": "assets/awards/cyber-arena-2026-daemon-ceremony.jpg",
+  "title": "Cyber Arena 2026 BTech track award ceremony, team daemon in second place",
+  "domain": "lpu.in",
+  "category": "award",
+  "w": 1599,
+  "h": 899
  }
 ]

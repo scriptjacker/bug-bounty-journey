@@ -52,7 +52,8 @@
    },
    {
     "term": "Burp Suite",
-    "weight": 2
+    "weight": 2,
+    "aliases": []
    },
    {
     "term": "Nmap",
@@ -422,7 +423,8 @@
    },
    {
     "term": "Burp Suite",
-    "weight": 2
+    "weight": 2,
+    "aliases": []
    },
    {
     "term": "risk",
@@ -473,7 +475,8 @@
    },
    {
     "term": "Burp Suite",
-    "weight": 2
+    "weight": 2,
+    "aliases": []
    },
    {
     "term": "Nmap",
