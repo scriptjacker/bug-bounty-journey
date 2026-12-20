@@ -2036,5 +2036,45 @@
   "category": "award",
   "w": 1599,
   "h": 899
+ },
+ {
+  "src": "assets/awards/shikhar-ctf-2026-day1-leaderboard.jpg",
+  "title": "Shikhar CTF at IIT Jammu, Day 1 jeopardy leaderboard, ScriptJackers first of 84 teams with 8,810 points and every challenge solved",
+  "domain": "iitjammu.ac.in",
+  "category": "award",
+  "w": 1882,
+  "h": 898
+ },
+ {
+  "src": "assets/awards/shikhar-ctf-2026-day1-final.jpg",
+  "title": "Shikhar CTF Day 1 final score at IIT Jammu, ScriptJackers first of the top 10 teams that qualified for attack and defence",
+  "domain": "iitjammu.ac.in",
+  "category": "award",
+  "w": 2000,
+  "h": 1441
+ },
+ {
+  "src": "assets/awards/shikhar-ctf-2026-day2-standings.jpg",
+  "title": "Shikhar CTF Day 2 attack and defence standings, ScriptJackers first with 1,400 points and no defence penalties",
+  "domain": "iitjammu.ac.in",
+  "category": "award",
+  "w": 1907,
+  "h": 1078
+ },
+ {
+  "src": "assets/awards/shikhar-ctf-2026-award.jpg",
+  "title": "Shikhar CTF winners, team ScriptJackers receiving first place at ISEA-ISAP 2026-27, IIT Jammu",
+  "domain": "iitjammu.ac.in",
+  "category": "award",
+  "w": 2000,
+  "h": 1500
+ },
+ {
+  "src": "assets/awards/shikhar-ctf-2026-team.jpg",
+  "title": "Team ScriptJackers at IIT Jammu after winning Shikhar CTF",
+  "domain": "iitjammu.ac.in",
+  "category": "award",
+  "w": 2000,
+  "h": 1125
  }
 ]

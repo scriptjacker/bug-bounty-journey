@@ -1,7 +1,7 @@
 // Interactive dotted globe. Raw WebGL, no library.
 // Land dots come from Natural Earth (tools/build-globe.mjs); markers and arcs come from data/orgs.json.
-import LAND from "./land-dots.js?v=c4040424";
-import { ORIGIN, COUNTRIES } from "./globe-data.js?v=c4040424";
+import LAND from "./land-dots.js?v=cf10cde2";
+import { ORIGIN, COUNTRIES } from "./globe-data.js?v=cf10cde2";
 
 const DEG = Math.PI / 180;
 const CAM = 4;                         // camera distance, globe radius is 1

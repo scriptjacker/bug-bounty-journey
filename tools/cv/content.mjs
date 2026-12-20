@@ -138,8 +138,9 @@ export function buildCv({ variant = "public", priv = null } = {}) {
   };
 
   const achievements = keep([
+    "Won Shikhar CTF at IIT Jammu (ISEA-ISAP 2026-27) as lead of team ScriptJackers: 1st of 84 teams in the jeopardy round with all 17 challenges solved, then 1st in the attack and defence final.",
     "Ranked 21st of 10,000 (All India Rank 21) in the HackWithIndia 2026 Web Hacking Competition.",
-    "Led teams ScriptJackers and daemon to 10 CTF podiums and 7 wins, including 1st of 68 and 2nd of 76 squads at Cyber Arena 2026 (CompTIA and Quick Heal Academy), TechFusion 2026, Rootbreach (NIT Jalandhar), Cyber War 2026, RCS 2026, Cyberthon 2026 and Encrypted CTF.",
+    "Led teams ScriptJackers and daemon to 11 CTF podiums and 8 wins, including 1st of 68 and 2nd of 76 squads at Cyber Arena 2026 (CompTIA and Quick Heal Academy), TechFusion 2026, Rootbreach (NIT Jalandhar), Cyber War 2026, RCS 2026, Cyberthon 2026 and Encrypted CTF.",
     { only: "public", text: "Letters of appreciation from Thales PSIRT, Drexel University CISO, Maastricht University, GeeksforGeeks, Nykaa." },
   ]);
 
