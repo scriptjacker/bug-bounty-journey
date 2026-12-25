@@ -54,6 +54,7 @@ const SKILLS = [
 
 const CERTS = [
   ["Burp Suite Certified Practitioner (BSCP)", "PortSwigger", "Nov 2026"],
+  ["CompTIA SecAI+ (CY0-001)", "CompTIA", "Dec 2026"],
   ["Certified Ethical Hacker (CEH v13)", "EC-Council", "Nov 2025"],
   ["Web Application Penetration Tester eXtreme (eWPTX v3)", "INE Security", "Dec 2025"],
   ["eLearnSecurity Junior Penetration Tester (eJPT v2)", "INE Security", "Jan 2026"],
@@ -78,7 +79,7 @@ export function buildCv({ variant = "public", priv = null } = {}) {
     ? "Penetration Tester | Application Security Consultant | Security Researcher"
     : "Penetration Tester and Security Researcher | Web, API, Mobile, Cloud and AI Security";
 
-  const record = `Reported vulnerabilities to ${f.orgsHeadline} organizations including Apple, NVIDIA and the United Nations, with ${f.hofHeadline} Hall of Fame listings, a CVSS 9.0 Netwrix advisory and CVE-2025-56697. BSCP, CEH, eWPTX, eJPT and APIsec certified.`;
+  const record = `Reported vulnerabilities to ${f.orgsHeadline} organizations including Apple, NVIDIA and the United Nations, with ${f.hofHeadline} Hall of Fame listings, a CVSS 9.0 Netwrix advisory and CVE-2025-56697. BSCP, SecAI+, CEH, eWPTX, eJPT and APIsec certified.`;
   const summary = withClients
     ? `Penetration tester and application security consultant. Through ScriptJacker LLP, runs manual VAPT engagements for SaaS companies in the Netherlands, Belgium, Germany and Slovenia, covering web applications, APIs, Android apps and cloud. ${record} Open to penetration testing, security consulting and application security roles.`
     : `Penetration tester and security researcher working on web applications, APIs, Android apps, cloud and AI systems. Founder of ScriptJacker LLP, which has run manual security testing for 150+ clients. ${record} Open to penetration testing, VAPT and AppSec roles.`;

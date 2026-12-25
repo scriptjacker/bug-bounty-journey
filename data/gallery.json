@@ -82,6 +82,15 @@
   "h": 880
  },
  {
+  "src": "assets/credentials/comptia-secai.jpg",
+  "title": "CompTIA SecAI+ (CY0-001) certification",
+  "domain": "comptia.org",
+  "category": "credential",
+  "verify": "https://verify.comptia.org",
+  "w": 1650,
+  "h": 1275
+ },
+ {
   "src": "assets/credentials/apisec-acp.jpg",
   "title": "APIsec Certified Practitioner (ACP)",
   "domain": "apisecuniversity.com",
