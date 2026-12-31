@@ -90,7 +90,7 @@ export function buildCv({ variant = "public", priv = null } = {}) {
     org: "ScriptJacker LLP",
     when: "2023 to Present",
     bullets: keep([
-      "Run manual Vulnerability Assessment and Penetration Testing (VAPT) for 150+ clients across web applications, REST and GraphQL APIs, Android apps, networks and cloud, with 2,500+ vulnerabilities reported and resolved.",
+      "Run manual Vulnerability Assessment and Penetration Testing (VAPT) for 150+ clients in Europe, the US and beyond, across web applications, REST and GraphQL APIs, Android apps, networks and cloud, with long term clients returning for repeat engagements.",
       "Agree scope and test type (black, grey or white box) with each client on a discovery call, then test against the OWASP Web Security Testing Guide (WSTG), PTES and the OWASP API Security Top 10.",
       "Write reports a developer can act on: CVSS score, reproduction steps, proof of concept, business impact and specific remediation for every finding.",
       { only: "public", text: "Test multi tenant SaaS products with separate tenant and role accounts, proving that one customer cannot read or change another customer's data." },
@@ -111,7 +111,7 @@ export function buildCv({ variant = "public", priv = null } = {}) {
     org: "Independent, bug bounty and vulnerability disclosure",
     when: "Nov 2023 to Present",
     bullets: keep([
-      `Reported vulnerabilities to ${f.orgsHeadline} organizations in ${f.countries}+ countries, including Apple, NVIDIA, Nokia, WHO, UNESCO, CERT-EU and the United Nations. Listed on ${f.hofHeadline} Halls of Fame, and the first researcher on ${f.first} of them.`,
+      `Reported 2,500+ vulnerabilities to ${f.orgsHeadline} organizations in ${f.countries}+ countries, including Apple, NVIDIA, Nokia, WHO, UNESCO, CERT-EU and the United Nations. Listed on ${f.hofHeadline} Halls of Fame, first on ${f.first} of them.`,
       "Found two flaws in Netwrix PingCastle, an Active Directory audit tool: updates installed without an integrity check, and a path traversal via prefix matching. Netwrix advisory ADV-2026-018 (CVSS 9.0), two CVEs pending.",
       "Published CVE-2025-56697 for a stored XSS, and reported SQL injection and information disclosure on Indian government sites through CERT-In.",
       { only: "public", text: "Exploited an IDOR exposing 85,000+ email addresses, turned mass assignment into account takeover, and reached shell access via an Apache Guacamole gateway on a Nokia subdomain found by Google dorking." },
