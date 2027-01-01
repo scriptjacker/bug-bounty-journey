@@ -271,7 +271,7 @@
 {"domain":"grabx.ch","name":"GrabX","sector":"company","country":"CH","first":false,"top":false,"recognition":["hof"],"reported":["XSS","Subdomain takeover","CSRF"]},
 {"domain":"hackclusive.com","name":"Hackclusive","sector":"company","country":"EU","first":false,"top":false,"recognition":["hof"]},
 {"domain":"han.nl","name":"HAN University of Applied Sciences","sector":"education","country":"NL","first":false,"top":false,"recognition":["hof"]},
-{"domain":"handelsblattgroup.com","name":"Handelsblatt Media Group","sector":"media","country":"DE","first":false,"top":true,"recognition":["hof"],"reported":["Account takeover","IDOR","Broken access control"]},
+{"domain":"handelsblattgroup.com","name":"Handelsblatt Media Group","sector":"media","country":"DE","first":false,"top":true,"recognition":["hof"],"note":"Top 5 researcher in its bug bounty program, and the only researcher from India on its Hall of Fame","reported":["Account takeover","IDOR","Broken access control"]},
 {"domain":"hanula.me","name":"Hanula","sector":"independent","country":"EU","first":false,"top":false,"recognition":["hof"],"url":"https://hanula.me/.well-known/acknowledgements.txt"},
 {"domain":"hebcal.com","name":"Hebcal","sector":"company","country":"US","first":false,"top":false,"recognition":["hof"]},
 {"domain":"hemnet.se","name":"Hemnet","sector":"company","country":"SE","first":false,"top":true,"recognition":[],"reported":["Session handling","Authentication flaw"]},
