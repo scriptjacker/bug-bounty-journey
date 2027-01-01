@@ -1,5 +1,5 @@
 // Organizations directory. The page ships prerendered (tools/prerender.mjs); this adds filtering, sorting and search.
-import { prepare, filtersHTML, rowHTML, top50HTML, resultText, matchFilter, sortOrgs, SORTS } from "./directory-render.js?v=10cdf7bd";
+import { prepare, filtersHTML, rowHTML, top50HTML, resultText, matchFilter, sortOrgs, SORTS } from "./directory-render.js?v=8a2be9e5";
 
 const $ = (s, r = document) => r.querySelector(s);
 const rows = $("[data-rows]");
